@@ -1,0 +1,27 @@
+<div class="custom-modal" id="contactModal">
+  <div class="custom-modal-content">
+
+    <!-- Header -->
+    <div class="modal-top">
+      <button class="back-btn" (click)="closeModal()">← Back</button>
+    </div>
+
+    <!-- Body -->
+    <div class="modal-body-custom">
+      <h2>Get in Touch</h2>
+      <p class="subtitle">We’ll contact you shortly</p>
+
+      <form (ngSubmit)="submitForm()">
+        <input type="text" placeholder="Name" required>
+        <input type="text" placeholder="Contact Number" required>
+        <input type="text" placeholder="Country" required>
+        <input type="email" placeholder="Email Address" required>
+
+        <button type="submit" class="submit-btn">
+          Submit
+        </button>
+      </form>
+    </div>
+
+  </div>
+</div>

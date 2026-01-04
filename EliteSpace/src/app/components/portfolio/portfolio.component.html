@@ -1,0 +1,55 @@
+<section id="projects" class="portfolio-section py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Our Projects</h2>
+  </div>
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="portfolio-card" (click)="openPortfolio('photos')">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" />
+          <div class="overlay">
+            <small>OUR WORK</small>
+            <h3>PROJECT PHOTOS</h3>
+            <span class="arrow">↗</span>
+          </div>
+        </div>
+        <button class="portfolio-btn" (click)="openPortfolio('photos')">
+          VIEW PHOTOS
+        </button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="portfolio-card" (click)="openPortfolio('progress')">
+          <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" />
+          <div class="overlay">
+            <small>OUR WORK</small>
+            <h3>IN PROGRESS</h3>
+            <span class="arrow">↗</span>
+          </div>
+        </div>
+        <button class="portfolio-btn" (click)="openPortfolio('progress')">
+          VIEW PHOTOS
+        </button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="portfolio-card" (click)="openPortfolio('videos')">
+          <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed" />
+          <div class="overlay">
+            <small>OUR WORK</small>
+            <h3>PROJECT VIDEOS</h3>
+            <span class="arrow">↗</span>
+          </div>
+        </div>
+        <button class="portfolio-btn" (click)="openPortfolio('videos')">
+          VIEW VIDEOS
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>

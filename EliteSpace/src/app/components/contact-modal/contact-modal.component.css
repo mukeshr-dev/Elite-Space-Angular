@@ -1,0 +1,112 @@
+/* Overlay */
+.custom-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: none;
+  z-index: 1050;
+}
+
+/* Modal Container */
+.custom-modal.show {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Modal Box */
+.custom-modal-content {
+  background: #ffffff;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 12px;
+  padding: 30px;
+  position: relative;
+  animation: fadeUp 0.3s ease;
+}
+
+/* Header */
+.modal-top {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 15px;
+  color: #333;
+  cursor: pointer;
+}
+
+/* Body */
+.modal-body-custom {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.modal-body-custom h2 {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* Form */
+.modal-body-custom form {
+  display: grid;
+  gap: 14px;
+}
+
+.modal-body-custom input {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.modal-body-custom input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Submit Button */
+.submit-btn {
+  margin-top: 10px;
+  padding: 14px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #0056b3;
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .custom-modal-content {
+    border-radius: 0;
+    height: 100%;
+    max-width: 100%;
+  }
+}

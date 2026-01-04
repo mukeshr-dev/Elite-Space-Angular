@@ -1,0 +1,52 @@
+.services-section {
+  padding: 50px 0;
+}
+
+.service-card {
+  height: 260px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Dark overlay for text readability */
+.service-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.75),
+    rgba(0, 0, 0, 0.2)
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+}
+
+.service-overlay h3 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .service-card {
+    height: 220px;
+  }
+}
+.service-card {
+  cursor: pointer;
+}
+.service-overlay {
+  pointer-events: none;
+}

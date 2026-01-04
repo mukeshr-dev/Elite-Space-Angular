@@ -1,0 +1,35 @@
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  color: #000;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+/* Sticky back container */
+.portfolio-back {
+  position: sticky;
+  top: 80px;              /* below fixed header */
+  z-index: 1000;
+  background: #fff;
+  padding: 10px 0;
+}
+
+/* Back button */
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #000;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}

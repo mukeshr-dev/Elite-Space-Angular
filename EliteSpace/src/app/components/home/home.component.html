@@ -1,0 +1,34 @@
+<!-- HERO -->
+<section [class.hidden]="activeSection !== null">
+  <app-hero></app-hero>
+</section>
+
+<!-- SERVICE PAIR -->
+<section [class.hidden]="activeSection !== null">
+  <app-service-pair></app-service-pair>
+</section>
+
+<!-- CLIENTS -->
+<section [class.hidden]="activeSection !== null">
+  <app-clients></app-clients>
+</section>
+
+<!-- ABOUT -->
+<section [class.hidden]="activeSection !== 'about'">
+  <app-about></app-about>
+</section>
+
+<!-- SERVICES -->
+<section [class.hidden]="activeSection !== null && activeSection !== 'services'">
+  <app-services></app-services>
+</section>
+
+<!-- PROJECTS -->
+<section [class.hidden]="activeSection !== null && activeSection !== 'projects'">
+  <app-portfolio></app-portfolio>
+</section>
+
+<!-- CONTACT -->
+<section [class.hidden]="activeSection !== 'contact'">
+  <app-contact></app-contact>
+</section>

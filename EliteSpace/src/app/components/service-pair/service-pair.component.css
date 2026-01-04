@@ -1,0 +1,119 @@
+/* SECTION */
+.pair-section {
+  padding: 60px 0;
+  background: #fff;
+}
+
+/* =========================
+   TOP SMALL BOXES
+========================= */
+
+.top-boxes {
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+.top-box {
+  background: #ffffff;
+  padding: 22px;
+  cursor: pointer;
+  border-top: 3px solid transparent;
+  transition: all 0.3s ease;
+  min-height: 130px;
+}
+
+.top-box h5 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.top-box p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* Active small box */
+.top-box.active {
+  border-top: 3px solid #000;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  background: #fff;
+}
+
+/* Hover */
+.top-box:hover {
+  background: #f9f9f9;
+}
+
+/* =========================
+   BIG SLIDER
+========================= */
+
+.big-slider {
+  overflow: hidden;
+  background: #fafafa;
+  position: relative;
+  z-index: 1;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.8s ease-in-out;
+  width: 100%;
+}
+
+.slider-track.no-transition {
+  transition: none;
+}
+
+.slide {
+  min-width: 100%;
+  padding: 50px 0;
+}
+
+.slide img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* TEXT */
+.slide h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.slide p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.read-more {
+  font-weight: 600;
+  color: #000;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .top-box {
+    margin-bottom: 20px;
+  }
+
+  .slide {
+    padding: 30px 0;
+  }
+
+  .slide h2 {
+    font-size: 22px;
+  }
+}

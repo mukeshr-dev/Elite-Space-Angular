@@ -1,0 +1,28 @@
+<section id="services" class="services-section">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Our Services</h2>
+  </div>
+
+  <div class="container">
+    <div class="row g-4">
+
+      <div
+        class="col-lg-3 col-md-6"
+        *ngFor="let service of services"
+      >
+        <div
+          class="service-card"
+          role="button"
+          tabindex="0"
+          [style.backgroundImage]="'url(' + service.image + ')'"
+          (click)="onServiceClick(service.key)"
+        >
+          <div class="service-overlay">
+            <h3>{{ service.name }}</h3>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

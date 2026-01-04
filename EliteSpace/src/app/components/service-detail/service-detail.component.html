@@ -1,0 +1,44 @@
+<section class="service-detail">
+  <div class="container">
+
+    <!-- PAGE HEADING -->
+    <h1 class="fw-bold mb-5">{{ title }}</h1>
+
+    <!-- ROWS -->
+    <div
+      class="row align-items-center mb-5"
+      *ngFor="let row of rows; let i = index"
+    >
+
+      <!-- IMAGE LEFT -->
+      <div class="col-md-6" *ngIf="i % 2 === 0">
+        <img [src]="row.image" class="img-fluid rounded" loading="lazy" alt="service image">
+      </div>
+
+      <!-- TEXT RIGHT -->
+      <div class="col-md-6" *ngIf="i % 2 === 0">
+        <ul class="service-points">
+          <li *ngFor="let point of row.points">
+            {{ point }}
+          </li>
+        </ul>
+      </div>
+
+      <!-- TEXT LEFT -->
+      <div class="col-md-6" *ngIf="i % 2 !== 0">
+        <ul class="service-points">
+          <li *ngFor="let point of row.points">
+            {{ point }}
+          </li>
+        </ul>
+      </div>
+
+      <!-- IMAGE RIGHT -->
+      <div class="col-md-6" *ngIf="i % 2 !== 0">
+        <img [src]="row.image" class="img-fluid rounded">
+      </div>
+
+    </div>
+
+  </div>
+</section>

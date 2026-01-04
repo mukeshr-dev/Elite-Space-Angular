@@ -1,0 +1,32 @@
+html {
+  scroll-padding-top: 80px;
+}
+.modal-open {
+  overflow: hidden;
+}
+.navbar .nav-link {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #007bff;
+}
+.navbar-brand {
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.navbar-brand:hover {
+  opacity: 0.8;
+}
+.hidden {
+  display: none !important;
+}
+body {
+  padding-top: 80px; /* adjust to your navbar height */
+}
+
+
+
+

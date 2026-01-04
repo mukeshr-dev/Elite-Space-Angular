@@ -1,0 +1,94 @@
+<section class="clients-section">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Clients</h2>
+  </div>
+
+  <div class="clients-slider">
+    <div class="clients-track">
+
+      <!-- ORIGINAL LOGOS -->
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/733/733547.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/2111/2111646.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/1409/1409946.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/3670/3670147.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/732/732221.png" />
+      </div>
+       <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/2504/2504929.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/3800/3800024.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/5968/5968705.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/5968/5968350.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/5968/5968525.png" />
+      </div>
+
+      <!-- DUPLICATE LOGOS (MANDATORY) -->
+       <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/733/733547.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/2111/2111646.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/1409/1409946.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/3670/3670147.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/732/732221.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/2504/2504929.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/3800/3800024.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/5968/5968705.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/5968/5968350.png" />
+      </div>
+      <div class="client-logo">
+        <img src="https://cdn-icons-png.flaticon.com/128/5968/5968525.png" />
+      </div>
+
+    </div>
+  </div>
+</section>
+ <p class="subtitle text-center mt-4">
+    Our clients include Property Owners, Design Agencies, Consultants and Contractors
+  </p>
+
+<section class="stats-section" #statsSection>
+  <div class="container">
+    <div class="row text-center">
+
+      <div class="col-md-3" *ngFor="let stat of stats">
+        <h1>
+          {{ stat.current }}
+          <span *ngIf="stat.suffix"> {{ stat.suffix }}</span>
+        </h1>
+        <p>{{ stat.label }}</p>
+      </div>
+
+    </div>
+  </div>
+</section>
